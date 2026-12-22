@@ -1,0 +1,1118 @@
+{
+  "cases": [
+    {
+      "case": "constants",
+      "expected": [
+        10,
+        100000,
+        4320,
+        4,
+        25,
+        20,
+        86400,
+        1000,
+        8,
+        100000
+      ],
+      "got": [
+        10,
+        100000,
+        4320,
+        4,
+        25,
+        20,
+        86400,
+        1000,
+        8,
+        100000
+      ],
+      "pass": true
+    },
+    {
+      "case": "flag_constants",
+      "expected": [
+        65536,
+        131072,
+        262144,
+        524288,
+        1048576,
+        2097152,
+        4194304,
+        8388608
+      ],
+      "got": [
+        65536,
+        131072,
+        262144,
+        524288,
+        1048576,
+        2097152,
+        4194304,
+        8388608
+      ],
+      "pass": true
+    },
+    {
+      "case": "fee_conversions",
+      "expected": [
+        "0",
+        "1/100000",
+        "1/200",
+        "1/100",
+        "199/200",
+        "399/400",
+        "99/100",
+        "199/200"
+      ],
+      "got": [
+        "0",
+        "1/100000",
+        "1/200",
+        "1/100",
+        "199/200",
+        "399/400",
+        "99/100",
+        "199/200"
+      ],
+      "pass": true
+    },
+    {
+      "case": "amm_enabled_both_required",
+      "expected": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "got": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "pass": true
+    },
+    {
+      "case": "invalid_asset_amount_matrix",
+      "expected": [
+        "temBAD_CURRENCY",
+        "temBAD_ISSUER",
+        "temBAD_AMM_TOKENS",
+        "tesSUCCESS",
+        "temBAD_AMM_TOKENS",
+        "temBAD_CURRENCY",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "temBAD_CURRENCY"
+      ],
+      "got": [
+        "temBAD_CURRENCY",
+        "temBAD_ISSUER",
+        "temBAD_AMM_TOKENS",
+        "tesSUCCESS",
+        "temBAD_AMM_TOKENS",
+        "temBAD_CURRENCY",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "temBAD_AMOUNT",
+        "tesSUCCESS",
+        "temBAD_CURRENCY"
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_preflight_order",
+      "expected": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_AMOUNT",
+        "temBAD_CURRENCY",
+        "tesSUCCESS",
+        "temBAD_FEE"
+      ],
+      "got": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_AMOUNT",
+        "temBAD_CURRENCY",
+        "tesSUCCESS",
+        "temBAD_FEE"
+      ],
+      "pass": true
+    },
+    {
+      "case": "create_preclaim_order",
+      "expected": [
+        "tecDUPLICATE",
+        "tecNO_AUTH",
+        "tecFROZEN",
+        "terNO_RIPPLE",
+        "tecINSUF_RESERVE_LINE",
+        "tecUNFUNDED_AMM",
+        "tecAMM_INVALID_TOKENS",
+        "terADDRESS_COLLISION",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "tecDUPLICATE",
+        "tecNO_AUTH",
+        "tecFROZEN",
+        "terNO_RIPPLE",
+        "tecINSUF_RESERVE_LINE",
+        "tecUNFUNDED_AMM",
+        "tecAMM_INVALID_TOKENS",
+        "terADDRESS_COLLISION",
+        "tecNO_PERMISSION",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "initial_lp_sqrt",
+      "expected": [
+        200.0,
+        4.0,
+        3,
+        10
+      ],
+      "got": [
+        200.0,
+        4.0,
+        3,
+        10
+      ],
+      "pass": true
+    },
+    {
+      "case": "lp_currency_order_prefix",
+      "expected": [
+        [
+          3,
+          "EUR",
+          "USD",
+          19
+        ],
+        [
+          3,
+          "EUR",
+          "USD",
+          19
+        ]
+      ],
+      "got": [
+        [
+          3,
+          "EUR",
+          "USD",
+          19
+        ],
+        [
+          3,
+          "EUR",
+          "USD",
+          19
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "creator_initial_state",
+      "expected": [
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 50,
+          "trading_fee_present": true,
+          "vote_fee_present": true,
+          "vote_weight": 100000
+        },
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 0,
+          "trading_fee_present": false,
+          "vote_fee_present": false,
+          "vote_weight": 100000
+        },
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 0,
+          "trading_fee_present": true,
+          "vote_fee_present": true,
+          "vote_weight": 100000
+        }
+      ],
+      "got": [
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 50,
+          "trading_fee_present": true,
+          "vote_fee_present": true,
+          "vote_weight": 100000
+        },
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 0,
+          "trading_fee_present": false,
+          "vote_fee_present": false,
+          "vote_weight": 100000
+        },
+        {
+          "auction_expiration": 87400,
+          "auction_price": 0,
+          "discounted_fee": 0,
+          "trading_fee_present": true,
+          "vote_fee_present": true,
+          "vote_weight": 100000
+        }
+      ],
+      "pass": true
+    },
+    {
+      "case": "equal_deposit_tokens_proportion",
+      "expected": [
+        "100",
+        "200"
+      ],
+      "got": [
+        "100",
+        "200"
+      ],
+      "pass": true
+    },
+    {
+      "case": "equal_deposit_limit_sides",
+      "expected": [
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ],
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ],
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ],
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ],
+        [
+          "tesSUCCESS",
+          "100",
+          "200",
+          "100"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "equal_deposit_lp_minimum",
+      "expected": [
+        "tecAMM_FAILED",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "tecAMM_FAILED",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "single_deposit_lp_tokens_out",
+      "expected": [
+        100.0,
+        99.749402,
+        99.497602
+      ],
+      "got": [
+        100.0,
+        99.749402,
+        99.497602
+      ],
+      "pass": true
+    },
+    {
+      "case": "single_deposit_asset_in_inverse",
+      "expected": [
+        210.0,
+        210.552764,
+        211.111111
+      ],
+      "got": [
+        210.0,
+        210.552764,
+        211.111111
+      ],
+      "pass": true
+    },
+    {
+      "case": "single_deposit_roundtrip_fee",
+      "expected": 210.0,
+      "got": 210.0,
+      "pass": true
+    },
+    {
+      "case": "single_withdraw_lp_tokens_in",
+      "expected": [
+        100.0,
+        100.225536,
+        100.452148
+      ],
+      "got": [
+        100.0,
+        100.225536,
+        100.452148
+      ],
+      "pass": true
+    },
+    {
+      "case": "single_withdraw_asset_out_inverse",
+      "expected": [
+        190.0,
+        189.594797,
+        189.189189
+      ],
+      "got": [
+        190.0,
+        189.594797,
+        189.189189
+      ],
+      "pass": true
+    },
+    {
+      "case": "single_withdraw_roundtrip_fee",
+      "expected": 190.0,
+      "got": 190.0,
+      "pass": true
+    },
+    {
+      "case": "equal_withdraw_tokens_proportion",
+      "expected": [
+        "250",
+        "500"
+      ],
+      "got": [
+        "250",
+        "500"
+      ],
+      "pass": true
+    },
+    {
+      "case": "equal_withdraw_limit_sides",
+      "expected": [
+        [
+          "tesSUCCESS",
+          "75",
+          "150",
+          "75"
+        ],
+        [
+          "tesSUCCESS",
+          "50",
+          "100",
+          "50"
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          "75",
+          "150",
+          "75"
+        ],
+        [
+          "tesSUCCESS",
+          "50",
+          "100",
+          "50"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "swap_asset_in",
+      "expected": [
+        500.0,
+        498.746867,
+        666.666667
+      ],
+      "got": [
+        500.0,
+        498.746867,
+        666.666667
+      ],
+      "pass": true
+    },
+    {
+      "case": "swap_asset_out",
+      "expected": [
+        1000.0,
+        1005.025126
+      ],
+      "got": [
+        1000.0,
+        1005.025126
+      ],
+      "pass": true
+    },
+    {
+      "case": "swap_clipping_and_max",
+      "expected": [
+        null,
+        null,
+        0.0
+      ],
+      "got": [
+        null,
+        null,
+        0.0
+      ],
+      "pass": true
+    },
+    {
+      "case": "swap_invariant_product",
+      "expected": [
+        true,
+        false,
+        true
+      ],
+      "got": [
+        true,
+        false,
+        true
+      ],
+      "pass": true
+    },
+    {
+      "case": "rounding_direction_table",
+      "expected": {
+        "adjustLPTokens": "downward",
+        "ammAssetIn_fixAMMv1_3": "upward",
+        "ammAssetOut_fixAMMv1_3": "downward",
+        "asset_deposit": "upward",
+        "asset_withdraw": "downward",
+        "initial_lp_fixAMMv1_3": "downward",
+        "lpTokensIn_fixAMMv1_3": "upward",
+        "lpTokensOut_fixAMMv1_3": "downward",
+        "lp_tokens_deposit": "downward",
+        "lp_tokens_withdraw": "upward",
+        "swap_in": "upward",
+        "swap_out": "downward"
+      },
+      "got": {
+        "adjustLPTokens": "downward",
+        "ammAssetIn_fixAMMv1_3": "upward",
+        "ammAssetOut_fixAMMv1_3": "downward",
+        "asset_deposit": "upward",
+        "asset_withdraw": "downward",
+        "initial_lp_fixAMMv1_3": "downward",
+        "lpTokensIn_fixAMMv1_3": "upward",
+        "lpTokensOut_fixAMMv1_3": "downward",
+        "lp_tokens_deposit": "downward",
+        "lp_tokens_withdraw": "upward",
+        "swap_in": "upward",
+        "swap_out": "downward"
+      },
+      "pass": true
+    },
+    {
+      "case": "adjust_lp_precision_loss",
+      "expected": [
+        "0",
+        "1000000000000000",
+        "100",
+        "100"
+      ],
+      "got": [
+        "0",
+        "1000000000000000",
+        "100",
+        "100"
+      ],
+      "pass": true
+    },
+    {
+      "case": "deposit_shape_matrix",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "withdraw_shape_matrix",
+      "expected": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED"
+      ],
+      "got": [
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "tesSUCCESS",
+        "temMALFORMED"
+      ],
+      "pass": true
+    },
+    {
+      "case": "deposit_preclaim_negatives",
+      "expected": [
+        "terNO_AMM",
+        "tecAMM_NOT_EMPTY",
+        "tecINTERNAL",
+        "tecAMM_EMPTY",
+        "tecINTERNAL",
+        "tecFROZEN",
+        "tecUNFUNDED_AMM",
+        "temBAD_AMM_TOKENS",
+        "tecINSUF_RESERVE_LINE",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "terNO_AMM",
+        "tecAMM_NOT_EMPTY",
+        "tecINTERNAL",
+        "tecAMM_EMPTY",
+        "tecINTERNAL",
+        "tecFROZEN",
+        "tecUNFUNDED_AMM",
+        "temBAD_AMM_TOKENS",
+        "tecINSUF_RESERVE_LINE",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "withdraw_preclaim_negatives",
+      "expected": [
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "tecAMM_BALANCE",
+        "tecAMM_BALANCE",
+        "tecFROZEN",
+        "tecAMM_BALANCE",
+        "temBAD_AMM_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "temBAD_AMM_TOKENS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "tecAMM_BALANCE",
+        "tecAMM_BALANCE",
+        "tecFROZEN",
+        "tecAMM_BALANCE",
+        "temBAD_AMM_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "temBAD_AMM_TOKENS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "deposit_apply_gates",
+      "expected": [
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_FAILED",
+        "tecAMM_FAILED",
+        "tecAMM_FAILED",
+        "temBAD_AMOUNT",
+        "tecUNFUNDED_AMM",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_FAILED",
+        "tecAMM_FAILED",
+        "tecAMM_FAILED",
+        "temBAD_AMOUNT",
+        "tecUNFUNDED_AMM",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "withdraw_apply_gates",
+      "expected": [
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecINTERNAL",
+        "tecAMM_BALANCE",
+        "tecAMM_BALANCE",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecINTERNAL",
+        "tecAMM_BALANCE",
+        "tecAMM_BALANCE",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "eprice_deposit_branch",
+      "expected": [
+        "accept_full",
+        "solve_quadratic",
+        "solve_quadratic"
+      ],
+      "got": [
+        "accept_full",
+        "solve_quadratic",
+        "solve_quadratic"
+      ],
+      "pass": true
+    },
+    {
+      "case": "vote_weight_truncation",
+      "expected": [
+        33333,
+        100000,
+        0,
+        33300
+      ],
+      "got": [
+        33333,
+        100000,
+        0,
+        33300
+      ],
+      "pass": true
+    },
+    {
+      "case": "vote_weighted_fee_truncation",
+      "expected": [
+        400,
+        0,
+        333,
+        0
+      ],
+      "got": [
+        400,
+        0,
+        333,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "case": "vote_slot_admission",
+      "expected": [
+        "update_existing",
+        "add",
+        "replace_min",
+        "replace_min",
+        "refresh_only",
+        "refresh_only"
+      ],
+      "got": [
+        "update_existing",
+        "add",
+        "replace_min",
+        "replace_min",
+        "refresh_only",
+        "refresh_only"
+      ],
+      "pass": true
+    },
+    {
+      "case": "vote_negatives",
+      "expected": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_FEE",
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "tecAMM_INVALID_TOKENS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_FEE",
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "tecAMM_INVALID_TOKENS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "discounted_fee_integer_division",
+      "expected": [
+        0,
+        0,
+        1,
+        99,
+        100
+      ],
+      "got": [
+        0,
+        0,
+        1,
+        99,
+        100
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_min_slot_price",
+      "expected": [
+        "20",
+        "0",
+        "10"
+      ],
+      "got": [
+        "20",
+        "0",
+        "10"
+      ],
+      "pass": true
+    },
+    {
+      "case": "auction_time_slot_boundaries",
+      "expected": [
+        0,
+        0,
+        1,
+        19,
+        null,
+        null,
+        null
+      ],
+      "got": [
+        0,
+        0,
+        1,
+        19,
+        null,
+        null,
+        null
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_computed_price_slots",
+      "expected": [
+        "1070",
+        1070.0,
+        1021.626711
+      ],
+      "got": [
+        "1070",
+        1070.0,
+        1021.626711
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_refund_and_burn",
+      "expected": [
+        [
+          "950",
+          "120"
+        ],
+        [
+          "500",
+          "570"
+        ],
+        [
+          "50",
+          "1020"
+        ]
+      ],
+      "got": [
+        [
+          "950",
+          "120"
+        ],
+        [
+          "500",
+          "570"
+        ],
+        [
+          "50",
+          "1020"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_pay_price_matrix",
+      "expected": [
+        [
+          "tesSUCCESS",
+          120
+        ],
+        [
+          "tecAMM_FAILED",
+          null
+        ],
+        [
+          "tesSUCCESS",
+          120
+        ],
+        [
+          "tesSUCCESS",
+          100
+        ],
+        [
+          "tecAMM_FAILED",
+          null
+        ],
+        [
+          "tesSUCCESS",
+          100
+        ],
+        [
+          "tecAMM_INVALID_TOKENS",
+          null
+        ]
+      ],
+      "got": [
+        [
+          "tesSUCCESS",
+          120
+        ],
+        [
+          "tecAMM_FAILED",
+          null
+        ],
+        [
+          "tesSUCCESS",
+          120
+        ],
+        [
+          "tesSUCCESS",
+          100
+        ],
+        [
+          "tecAMM_FAILED",
+          null
+        ],
+        [
+          "tesSUCCESS",
+          100
+        ],
+        [
+          "tecAMM_INVALID_TOKENS",
+          null
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_preflight_negatives",
+      "expected": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_AMOUNT",
+        "temBAD_CURRENCY",
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "temBAD_AMM_TOKENS",
+        "temBAD_AMOUNT",
+        "temBAD_CURRENCY",
+        "temMALFORMED",
+        "temMALFORMED",
+        "tesSUCCESS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "bid_preclaim_negatives",
+      "expected": [
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "terNO_ACCOUNT",
+        "tecAMM_INVALID_TOKENS",
+        "temBAD_AMM_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "terNO_AMM",
+        "tecAMM_EMPTY",
+        "terNO_ACCOUNT",
+        "tecAMM_INVALID_TOKENS",
+        "temBAD_AMM_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tecAMM_INVALID_TOKENS",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "trading_fee_auction_discount",
+      "expected": [
+        50,
+        50,
+        500,
+        500,
+        500
+      ],
+      "got": [
+        50,
+        50,
+        500,
+        500,
+        500
+      ],
+      "pass": true
+    },
+    {
+      "case": "delete_empty_only",
+      "expected": [
+        "terNO_AMM",
+        "tecAMM_NOT_EMPTY",
+        "tesSUCCESS"
+      ],
+      "got": [
+        "terNO_AMM",
+        "tecAMM_NOT_EMPTY",
+        "tesSUCCESS"
+      ],
+      "pass": true
+    },
+    {
+      "case": "exact_result_codes",
+      "expected": [
+        -299,
+        -298,
+        -297,
+        -295,
+        -294,
+        -276,
+        -261,
+        -96,
+        -90,
+        -87,
+        -86,
+        0,
+        122,
+        137,
+        139,
+        141,
+        144,
+        149,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        169
+      ],
+      "got": [
+        -299,
+        -298,
+        -297,
+        -295,
+        -294,
+        -276,
+        -261,
+        -96,
+        -90,
+        -87,
+        -86,
+        0,
+        122,
+        137,
+        139,
+        141,
+        144,
+        149,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        169
+      ],
+      "pass": true
+    },
+    {
+      "case": "constants_canonical_sha256_full",
+      "expected": "8fc1efb6b628911250769b39f530dca0cd005858c1a6df4edbf12e0153d35b13",
+      "got": "8fc1efb6b628911250769b39f530dca0cd005858c1a6df4edbf12e0153d35b13",
+      "pass": true
+    }
+  ],
+  "constants_canonical_sha256": "8fc1efb6b628911250769b39f530dca0cd005858c1a6df4edbf12e0153d35b13",
+  "overall_pass": true,
+  "pinned_commit": "0085a1ff885d6a446369cf73a4430f75af22be55"
+}
+HARNESS PASS: all 50 cases passed
